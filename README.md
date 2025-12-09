@@ -1,0 +1,1 @@
+Este site é destinado àqueles que têm dificuldade pera dormir por causa do ronco e/ou apanéia do sono. Existe uma alternativa para melhorar a qualidade do sono relativamente simples e economicamente viável com aparelhos intra orais.
